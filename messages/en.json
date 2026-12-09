@@ -1,0 +1,554 @@
+{
+  "Metadata": {
+    "siteName": "Shriji Biomed",
+    "title": "Shriji Biomed | Toxicology, GLP & Regulatory Consultancy",
+    "titleTemplate": "%s | Shriji Biomed",
+    "description": "Specialized consultancy in toxicology, preclinical research, GLP compliance, laboratory quality systems and regulatory documentation."
+  },
+  "Common": {
+    "skipToContent": "Skip to content",
+    "learnMore": "Learn more",
+    "sendEnquiry": "Send an enquiry"
+  },
+  "Nav": {
+    "main": "Main",
+    "menu": "Menu",
+    "close": "Close",
+    "home": "Shriji Biomed home",
+    "logoAlt": "Shriji Biomed: Serving Excellence",
+    "services": "Services",
+    "allServices": "All services",
+    "expertise": "Expertise",
+    "industries": "Industries",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "Breadcrumbs": {
+    "label": "Breadcrumb",
+    "home": "Home"
+  },
+  "Home": {
+    "tagline": "Scientific Excellence. Regulatory Confidence. Trusted Expertise.",
+    "experience": "Over 20 years of industry experience.",
+    "hero": {
+      "alt": "Microscope objectives above a glass slide, with a gloved hand at the focus",
+      "caption": "Toxicology<dot></dot>GLP Compliance<br></br>Veterinary Expertise<dot></dot>Laboratory Science<br></br>Regulatory Consultancy"
+    },
+    "about": {
+      "title": "About Shriji Biomed",
+      "cta": "More about us",
+      "alt": "Gloved hands adjusting a laboratory microscope"
+    },
+    "services": {
+      "title": "Our Services",
+      "cta": "Explore our services",
+      "alt": "Petri dishes of tablets, capsules and plant samples beside laboratory glassware"
+    },
+    "expertise": {
+      "title": "Our core expertise.",
+      "cta": "Explore our expertise",
+      "cards": {
+        "glp": {
+          "title": "Good Laboratory Practice (GLP) & Preclinical Research",
+          "body": "GLP study monitoring and oversight, CRO qualification and monitoring, and preclinical study protocol and report review.",
+          "alt": "White laboratory mouse beside an organ-on-chip device and a cell model on a monitor"
+        },
+        "tox": {
+          "title": "Toxicology & Risk Assessment",
+          "body": "Toxicological data evaluation and interpretation, health-based exposure assessments, and toxicological risk characterization.",
+          "alt": "Assorted tablets and capsules in a petri dish"
+        }
+      }
+    },
+    "industries": {
+      "lead": "Industries we serve.",
+      "body": "Pharmaceutical, agrochemical and healthcare organizations,<br></br>CROs, preclinical facilities and testing laboratories.",
+      "cta": "See all industries",
+      "captions": {
+        "pharma": "Pharmaceuticals & APIs",
+        "agro": "Agrochemicals",
+        "health": "Healthcare",
+        "cro": "CROs & laboratories"
+      },
+      "alts": {
+        "pharma": "Petri dishes of assorted tablets and capsules",
+        "agro": "Plantlets growing in test tubes in a rack",
+        "health": "Cream jars and serum bottles on white fabric",
+        "cro": "Rack of labelled sample tubes in a laboratory instrument"
+      }
+    }
+  },
+  "About": {
+    "metaTitle": "About Us – 20+ Years in Toxicology & GLP",
+    "metaDescription": "Shriji Biomed brings over 20 years of experience in toxicology, preclinical research, laboratory operations, GLP compliance and quality management systems.",
+    "eyebrow": "About us",
+    "title": "About Shriji Biomed",
+    "imageAlt": "Gloved hand at a microscope above an illuminated slide",
+    "paragraphs": [
+      "Shriji Biomed is a specialized scientific and regulatory consultancy providing comprehensive services in toxicology, preclinical research, Good Laboratory Practice (GLP), laboratory quality systems, and regulatory documentation for the pharmaceutical, agrochemical, and healthcare industries.",
+      "With over 20 years of industry experience in toxicology, preclinical research, laboratory operations, GLP compliance, and quality management systems, we deliver scientifically robust and regulatory-focused solutions tailored to the needs of manufacturers, Contract Research Organizations (CROs), research institutions, and testing laboratories.",
+      "Our expertise encompasses GLP study monitoring, CRO oversight, toxicological evaluation, scientific report writing, laboratory quality system assessments, and consultancy for laboratories operating under ISO/IEC 17025 and NABL accreditation requirements.",
+      "Our professional network includes specialized toxicologists and scientific experts with relevant credentials such as DABT (Diplomate of the American Board of Toxicology), ERT (European Registered Toxicologist), and UKRT (UK Register of Toxicologists), providing access to specialized expertise for scientific assessments and regulatory projects.",
+      "By integrating toxicological science, veterinary knowledge, laboratory quality expertise, and regulatory understanding, Shriji Biomed supports organizations in strengthening scientific integrity, improving laboratory performance, and meeting applicable quality and regulatory expectations."
+    ],
+    "pillarsTitle": "Mission, vision and commitment.",
+    "pillars": {
+      "mission": {
+        "title": "Our Mission",
+        "body": "To provide reliable, scientifically robust, and regulatory-focused consultancy services that support product safety, informed decision-making, and compliance with applicable regulatory expectations."
+      },
+      "vision": {
+        "title": "Our Vision",
+        "body": "To be a trusted scientific and regulatory consultancy partner recognized for technical excellence, professional integrity, and practical solutions across pharmaceutical, agrochemical, and healthcare sectors."
+      },
+      "commitment": {
+        "title": "Our Commitment",
+        "body": "At Shriji Biomed, we are committed to delivering scientifically sound, technically robust, and regulatory-focused consultancy services that support product safety, scientific integrity, and quality in preclinical research."
+      }
+    },
+    "leader": {
+      "title": "Message from Our Leader",
+      "name": "Dr. Bipinchandra Trada",
+      "credentials": "MVSc, DABT, ERT, UKRT",
+      "role": "Chief Scientific Officer",
+      "paragraphs": [
+        "With over 20 years of experience in preclinical toxicology, laboratory operations, and regulatory services, I have had the privilege of working in leading roles with CROs and pharmaceutical companies. My professional journey has been driven by a commitment to scientific integrity, GLP compliance, and the highest standards of laboratory quality.",
+        "At Shriji Biomed, our mission is to deliver scientifically robust, reliable, and regulatory-focused solutions that help organizations strengthen product safety, laboratory quality systems, and regulatory compliance. We strive to build lasting partnerships through scientific excellence, professional integrity, and client-focused expertise."
+      ],
+      "quote": "Our commitment is to transform scientific expertise into trusted regulatory solutions."
+    }
+  },
+  "WhyChoose": {
+    "title": "Why choose Shriji Biomed?",
+    "intro": "Our commitment is to transform scientific expertise into trusted regulatory solutions.",
+    "items": {
+      "experience": {
+        "title": "20+ Years of Industry Experience",
+        "body": "Extensive experience across toxicology, laboratory operations, and preclinical research."
+      },
+      "glp": {
+        "title": "GLP Expertise",
+        "body": "Scientific and quality-focused support for preclinical studies and laboratory compliance."
+      },
+      "veterinary": {
+        "title": "Veterinary & Laboratory Knowledge",
+        "body": "Practical understanding of veterinary science, toxicology laboratories, and preclinical research."
+      },
+      "specialists": {
+        "title": "Specialized Toxicology Professionals",
+        "body": "Access to experts with relevant DABT, ERT, and UKRT credentials."
+      },
+      "evidence": {
+        "title": "Evidence-Based Assessments",
+        "body": "Scientific conclusions supported by available data, appropriate methodologies, and documented rationale."
+      },
+      "regulatory": {
+        "title": "Regulatory-Focused Solutions",
+        "body": "Consultancy tailored to applicable regulatory expectations and client requirements."
+      },
+      "client": {
+        "title": "Client-Centric Approach",
+        "body": "Flexible scientific support for pharmaceutical, agrochemical, and healthcare organizations."
+      }
+    }
+  },
+  "Services": {
+    "metaTitle": "Toxicology & Regulatory Consultancy Services",
+    "metaDescription": "Specialized scientific services to support preclinical research, toxicological evaluation, exposure assessment, and regulatory documentation.",
+    "eyebrow": "Our services",
+    "title": "Our Services",
+    "intro": "Shriji Biomed provides specialized scientific services to support preclinical research, toxicological evaluation, exposure assessment, and regulatory documentation.",
+    "includesTitle": "Our services include",
+    "offeringsTitle": "Our Service Offerings",
+    "approachTitle": "Our Approach",
+    "relatedTitle": "Related services.",
+    "number": "Service {n}",
+    "imageAlt": "Gloved hand holding a capsule above dishes of samples",
+    "cta": {
+      "title": "Discuss your project.",
+      "body": "Tell us about your study, product or laboratory, and we will get back to you.",
+      "button": "Send an enquiry"
+    },
+    "items": {
+      "glp": {
+        "title": "Preclinical GLP Study Monitoring",
+        "tag": "GLP",
+        "summary": "Scientific oversight and monitoring of preclinical studies to support study quality, protocol compliance, data integrity, and alignment with applicable regulatory expectations.",
+        "alt": "White laboratory mouse among tablets and capsules",
+        "includes": [
+          "Review of study protocols and study plans.",
+          "Monitoring of preclinical study progress.",
+          "Review of study conduct against approved protocols.",
+          "Assessment of deviations and their potential scientific impact.",
+          "Review of study records, raw data, and draft reports, where authorized.",
+          "Scientific review of final study reports.",
+          "Support for GLP compliance assessments and documentation."
+        ],
+        "metaTitle": "Preclinical GLP Study Monitoring",
+        "metaDescription": "Scientific oversight of preclinical studies for study quality, protocol compliance, data integrity and alignment with regulatory expectations."
+      },
+      "cro": {
+        "title": "CRO Monitoring and Oversight",
+        "tag": "CRO",
+        "summary": "Independent scientific and operational oversight to help sponsors evaluate CRO performance and monitor outsourced nonclinical studies.",
+        "alt": "Gloved hands writing notes beside a tray of sample containers",
+        "includes": [
+          "CRO qualification and capability assessment.",
+          "Review of study scope, timelines, and deliverables.",
+          "Monitoring of study progress against agreed requirements.",
+          "Review of study documentation and reporting quality.",
+          "Identification and communication of study-related concerns.",
+          "Support for sponsor oversight and CRO performance evaluation."
+        ],
+        "metaTitle": "CRO Monitoring and Oversight",
+        "metaDescription": "Independent scientific and operational oversight to help sponsors evaluate CRO performance and monitor outsourced nonclinical studies."
+      },
+      "tox": {
+        "title": "Toxicological Review and Scientific Report Writing",
+        "tag": "Toxicology",
+        "summary": "Expert toxicological review and preparation of scientific reports to support product safety assessments and regulatory submissions.",
+        "alt": "White laboratory rat on clear glassware",
+        "includes": [
+          "Review and interpretation of toxicological data.",
+          "Evaluation of published scientific literature.",
+          "Assessment of relevant nonclinical study findings.",
+          "Preparation and review of toxicological assessment reports.",
+          "Scientific justification of safety conclusions.",
+          "Integration of available data into structured technical documentation."
+        ],
+        "metaTitle": "Toxicological Review & Report Writing",
+        "metaDescription": "Expert toxicological review and preparation of scientific reports to support product safety assessments and regulatory submissions."
+      },
+      "pde": {
+        "title": "Permitted Daily Exposure (PDE) Assessment",
+        "tag": "PDE",
+        "summary": "Scientific assessment of health-based exposure limits for pharmaceutical substances, including active pharmaceutical ingredients (APIs), based on available toxicological and pharmacological evidence.",
+        "alt": "Blue-gloved hands holding a petri dish of cultures",
+        "includes": [
+          "Collection and review of relevant toxicological data.",
+          "Identification and evaluation of critical study findings.",
+          "Determination of the relevant point of departure.",
+          "Application of appropriate uncertainty or adjustment factors.",
+          "Calculation and justification of PDE values.",
+          "Preparation of scientifically supported PDE assessment reports."
+        ],
+        "metaTitle": "Permitted Daily Exposure (PDE) Assessment",
+        "metaDescription": "Health-based exposure limits for pharmaceutical substances and APIs, derived from toxicological and pharmacological evidence, with supported PDE reports."
+      },
+      "oel": {
+        "title": "Occupational Exposure Limit (OEL) Assessment",
+        "tag": "OEL",
+        "summary": "Scientific evaluation of occupational hazards to support the establishment of health-based occupational exposure limits for pharmaceutical ingredients, chemicals, and other relevant substances.",
+        "alt": "Gloved hands filling capsules on a laboratory tray",
+        "includes": [
+          "Review of toxicological and pharmacological properties.",
+          "Evaluation of acute and repeated-dose toxicity.",
+          "Assessment of relevant target-organ toxicity.",
+          "Review of sensitization, genotoxicity, and other relevant endpoints.",
+          "Derivation or evaluation of health-based exposure limits.",
+          "Preparation of OEL assessment reports and supporting scientific rationales."
+        ],
+        "metaTitle": "Occupational Exposure Limit (OEL) Assessment",
+        "metaDescription": "Scientific evaluation of occupational hazards to set health-based exposure limits for pharmaceutical ingredients, chemicals and other substances."
+      },
+      "ear": {
+        "title": "Environmental Assessment Report (EAR)",
+        "tag": "EAR",
+        "summary": "Scientific and regulatory support for environmental assessments of pharmaceutical substances, agrochemicals, and other relevant products, according to the applicable regulatory framework.",
+        "alt": "Gloved hands holding a petri dish of soil samples",
+        "includes": [
+          "Review of environmental fate and ecotoxicity data.",
+          "Assessment of environmental exposure and potential risks.",
+          "Review of relevant environmental study reports.",
+          "Identification of data gaps and additional information needs.",
+          "Preparation of environmental assessment documentation.",
+          "Scientific justification of conclusions and recommendations."
+        ],
+        "metaTitle": "Environmental Assessment Report (EAR)",
+        "metaDescription": "Scientific and regulatory support for environmental assessments of pharmaceutical substances, agrochemicals and other relevant products."
+      },
+      "qsar": {
+        "title": "Quantitative Structure–Activity Relationship (QSAR) Assessment",
+        "tag": "QSAR",
+        "summary": "Computational toxicology support using appropriate QSAR models and in-silico approaches to investigate potential toxicological hazards and support weight-of-evidence evaluations.",
+        "alt": "Pipette above a glass tube of blue liquid, with chemical structures drawn over it",
+        "includes": [
+          "Review of chemical structures and available substance information.",
+          "Selection of suitable QSAR tools and models.",
+          "Evaluation of model applicability domains.",
+          "Review and interpretation of predictions.",
+          "Assessment of prediction reliability and limitations.",
+          "Integration of QSAR results with available experimental and literature data.",
+          "Preparation of QSAR assessment reports."
+        ],
+        "metaTitle": "QSAR Assessment & In-Silico Toxicology",
+        "metaDescription": "Computational toxicology using QSAR models and in-silico approaches to identify potential hazards and support weight-of-evidence evaluations."
+      },
+      "nabl": {
+        "title": "NABL Accreditation & ISO/IEC 17025 Consultancy",
+        "tag": "NABL",
+        "summary": "Scientific and quality management consultancy to support testing and calibration laboratories in implementing, maintaining, and improving quality systems in accordance with ISO/IEC 17025:2017 and applicable NABL accreditation requirements.",
+        "alt": "Laboratory microscope beside racks of sample tubes",
+        "includes": [
+          "ISO/IEC 17025 gap assessment and compliance review.",
+          "NABL accreditation preparation and implementation support.",
+          "Quality management system documentation.",
+          "Internal audit and management review support.",
+          "Corrective and preventive action (CAPA) implementation support.",
+          "Laboratory personnel training and competency assessment.",
+          "Support for laboratory readiness for NABL assessments."
+        ],
+        "metaTitle": "NABL & ISO/IEC 17025 Consultancy",
+        "metaDescription": "ISO/IEC 17025:2017 and NABL accreditation consultancy: gap assessments, quality systems, internal audits, CAPA and staff competency support."
+      },
+      "pm": {
+        "title": "Project Management Services",
+        "tag": "Project Management",
+        "summary": "We provide end-to-end project management services for preclinical research, toxicology studies, and regulatory safety assessments, supporting pharmaceutical, biotechnology, agrochemical, and healthcare industries.",
+        "overview": "Our services facilitate the effective planning, coordination, monitoring, and execution of preclinical studies through collaboration with qualified Contract Research Organizations (CROs), toxicology laboratories, and regulatory experts. We focus on scientific integrity, regulatory compliance, quality assurance, and timely project delivery.",
+        "alt": "Gloved hand writing on a clipboard of study documents beside safety goggles",
+        "offerings": [
+          {
+            "title": "Preclinical Study Planning and Coordination",
+            "points": [
+              "Development of study plans, timelines, and project milestones.",
+              "Identification and selection of suitable CROs and testing laboratories.",
+              "Coordination of study protocols, test systems, and study requirements.",
+              "Management of study initiation, execution, and completion activities."
+            ]
+          },
+          {
+            "title": "Toxicology Study Management",
+            "points": [
+              "Coordination of acute, subacute, subchronic, and chronic toxicity studies.",
+              "Management of genotoxicity, irritation, sensitization, and other applicable safety studies.",
+              "Coordination of implantation, systemic toxicity, and biological evaluation studies for medical devices.",
+              "Monitoring of study progress, deviations, and critical milestones."
+            ]
+          },
+          {
+            "title": "CRO and Laboratory Management",
+            "points": [
+              "CRO identification, qualification, and technical coordination.",
+              "Coordination of laboratory testing, sample shipment, and documentation.",
+              "Monitoring of study progress against agreed timelines and deliverables.",
+              "Facilitation of communication among sponsors, CROs, laboratories, and scientific experts."
+            ]
+          },
+          {
+            "title": "GLP Compliance and Quality Oversight",
+            "points": [
+              "Coordination of studies conducted in accordance with applicable Good Laboratory Practice (GLP) requirements.",
+              "Review of study protocols, amendments, and final reports.",
+              "Support for GLP compliance assessments and laboratory audits.",
+              "Coordination of deviations, corrective and preventive actions (CAPA), and quality-related observations."
+            ]
+          },
+          {
+            "title": "Scientific and Regulatory Documentation",
+            "points": [
+              "Review and coordination of study protocols and final study reports.",
+              "Toxicological data interpretation and scientific report review.",
+              "Support for toxicological risk assessments and regulatory submissions.",
+              "Preparation and review of applicable regulatory documents in collaboration with qualified subject-matter experts."
+            ]
+          },
+          {
+            "title": "Project Monitoring and Delivery",
+            "points": [
+              "Preparation of project schedules, budgets, and milestone trackers.",
+              "Monitoring of project costs, timelines, and deliverables.",
+              "Identification and management of project risks and potential delays.",
+              "Regular progress updates and communication with clients.",
+              "Coordination of final reports and project closure."
+            ]
+          }
+        ],
+        "approach": [
+          "We follow a structured, risk-based, and scientifically driven approach to preclinical project management, emphasizing regulatory alignment, transparent communication, efficient resource utilization, and timely delivery.",
+          "By serving as a central coordination partner between sponsors, CROs, laboratories, and regulatory specialists, we help simplify complex preclinical and toxicology projects while maintaining a strong focus on quality and compliance."
+        ],
+        "metaTitle": "Preclinical Project Management Services",
+        "metaDescription": "End-to-end project management for preclinical research, toxicology studies and regulatory safety assessments, with qualified CROs and laboratories."
+      }
+    }
+  },
+  "Expertise": {
+    "metaTitle": "Our Core Expertise",
+    "metaDescription": "GLP and preclinical research, toxicology and risk assessment, veterinary laboratory expertise, DABT/ERT/UKRT professionals and regulatory documentation.",
+    "eyebrow": "Our core expertise",
+    "title": "Our Core Expertise",
+    "intro": "Our expertise encompasses GLP study monitoring, CRO oversight, toxicological evaluation, scientific report writing, laboratory quality system assessments, and consultancy for laboratories operating under ISO/IEC 17025 and NABL accreditation requirements.",
+    "imageAlt": "Gloved hand holding a flask of orange liquid beside glassware, with chemical structures drawn over it",
+    "items": {
+      "glp": {
+        "title": "Good Laboratory Practice (GLP) & Preclinical Research",
+        "points": [
+          "GLP study monitoring and oversight.",
+          "CRO qualification and monitoring.",
+          "Preclinical study protocol and report review.",
+          "GLP compliance and quality system assessments.",
+          "Study documentation and data integrity review.",
+          "Support for GLP-related regulatory requirements."
+        ]
+      },
+      "tox": {
+        "title": "Toxicology & Risk Assessment",
+        "points": [
+          "Toxicological data evaluation and interpretation.",
+          "Toxicological review and scientific report writing.",
+          "Health-based exposure assessments.",
+          "PDE and OEL assessments.",
+          "Toxicological risk characterization.",
+          "Scientific literature review and weight-of-evidence assessment."
+        ]
+      },
+      "vet": {
+        "title": "Veterinary & Toxicology Laboratory Expertise",
+        "points": [
+          "Veterinary expertise supporting preclinical research and laboratory studies.",
+          "Understanding of laboratory animal science and study-related procedures.",
+          "Scientific review of toxicology study design and conduct.",
+          "Review of laboratory study documentation and findings.",
+          "Support for laboratory quality systems and GLP compliance.",
+          "Scientific interpretation of preclinical study results."
+        ]
+      },
+      "specialists": {
+        "title": "Specialized Toxicology Professionals",
+        "intro": "Our professional network includes specialists with relevant toxicology qualifications and credentials, including:",
+        "points": [
+          "MVSc: Master of Veterinary Pharmacology & Toxicology.",
+          "DABT: Diplomate of the American Board of Toxicology.",
+          "ERT: European Registered Toxicologist.",
+          "UKRT: UK Register of Toxicologists."
+        ],
+        "outro": "Their expertise can support toxicological evaluations, scientific report review, risk assessments, and regulatory consultancy, depending on project requirements."
+      },
+      "docs": {
+        "title": "Regulatory & Scientific Documentation",
+        "points": [
+          "PDE assessment reports.",
+          "OEL assessment reports.",
+          "Environmental Assessment Reports (EAR).",
+          "QSAR and in-silico toxicology reports.",
+          "Toxicological risk assessment reports.",
+          "Scientific reviews and regulatory documentation support."
+        ]
+      }
+    }
+  },
+  "Industries": {
+    "metaTitle": "Industries We Serve",
+    "metaDescription": "Scientific and regulatory support for pharmaceutical, agrochemical and healthcare organizations, CROs, preclinical facilities and testing laboratories.",
+    "eyebrow": "Industries we serve",
+    "title": "Industries We Serve",
+    "intro": "Flexible scientific support for pharmaceutical, agrochemical, and healthcare organizations.",
+    "imageAlt": "Plant samples growing in laboratory test tubes",
+    "items": [
+      "Pharmaceutical manufacturers and API producers.",
+      "Agrochemical manufacturers.",
+      "Healthcare and medical technology organizations.",
+      "Contract Research Organizations (CROs).",
+      "Preclinical research facilities.",
+      "Toxicology and analytical testing laboratories.",
+      "Organizations implementing or maintaining GLP and ISO/IEC 17025 quality systems."
+    ]
+  },
+  "Contact": {
+    "metaTitle": "Contact Us – Toxicology & GLP Consultancy",
+    "metaDescription": "Contact Shriji Biomed in Ahmedabad for toxicology, GLP and regulatory consultancy.",
+    "eyebrow": "Contact us",
+    "title": "Contact us",
+    "intro": "Tell us about your study, product or laboratory, and we will get back to you.",
+    "imageAlt": "Laboratory workstation with a microscope, computer and telephone",
+    "details": {
+      "title": "Contact details",
+      "office": "Registered office",
+      "email": "Email",
+      "phone": "Mobile",
+      "services": "Services we offer"
+    },
+    "form": {
+      "title": "Send an enquiry",
+      "name": "Name",
+      "email": "Email",
+      "organization": "Organization",
+      "phone": "Phone (optional)",
+      "service": "Service of interest",
+      "serviceAny": "General enquiry",
+      "message": "Message",
+      "submit": "Send enquiry",
+      "sending": "Sending…",
+      "success": "Thank you. Your enquiry has been received.",
+      "failed": "Please check the highlighted fields.",
+      "errors": {
+        "required": "This field is required.",
+        "email": "Enter a valid email address.",
+        "message": "Please add a few more details (at least 10 characters)."
+      },
+      "sendFailed": "We couldn’t send your enquiry right now. Please email us at {email} or call {phone}.",
+      "rateLimited": "Too many enquiries from your connection. Please try again in a few minutes."
+    }
+  },
+  "Footer": {
+    "title": "Transforming scientific expertise into trusted regulatory solutions",
+    "contactTitle": "Get in touch",
+    "links": "Footer",
+    "copyright": "© {year} Shriji Biomed",
+    "credit": "Designed and maintained by <link>ePhoenix</link>"
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for does not exist.",
+    "backHome": "Back to home"
+  },
+  "Error": {
+    "title": "Something went wrong",
+    "retry": "Try again"
+  },
+  "Emails": {
+    "footerTagline": "Transforming scientific expertise into trusted regulatory solutions.",
+    "copyright": "© {year} Shriji Biomed",
+    "credit": "Designed and maintained by",
+    "links": {
+      "services": "Services",
+      "expertise": "Expertise",
+      "industries": "Industries",
+      "about": "About",
+      "contact": "Contact"
+    },
+    "fields": {
+      "name": "Name",
+      "email": "Email",
+      "organization": "Organization",
+      "phone": "Phone",
+      "service": "Service of interest",
+      "message": "Message",
+      "submitted": "Submitted",
+      "notProvided": "Not provided",
+      "generalEnquiry": "General enquiry"
+    },
+    "admin": {
+      "subject": "New enquiry from {name}: {service}",
+      "preheader": "{name} sent an enquiry through the website.",
+      "eyebrow": "New website enquiry",
+      "title": "{name} would like to hear from you.",
+      "intro": "An enquiry was submitted through the contact form on the Shriji Biomed website. Replying to this email goes straight to {name}.",
+      "reply": "Reply to {name}"
+    },
+    "client": {
+      "subject": "Thank you for contacting Shriji Biomed",
+      "preheader": "We have received your enquiry and will get back to you soon.",
+      "eyebrow": "Enquiry received",
+      "greeting": "Dear {name},",
+      "p1": "Thank you for contacting Shriji Biomed. We have received your enquiry, and a member of our team will get back to you soon.",
+      "summary": "Here is a copy of what you sent us:",
+      "quote": "Our commitment is to transform scientific expertise into trusted regulatory solutions.",
+      "quoteBy": "Dr. Bipinchandra Trada, Chief Scientific Officer",
+      "cta": "Explore our services",
+      "signoff": "Kind regards,",
+      "team": "The Shriji Biomed team"
+    }
+  }
+}

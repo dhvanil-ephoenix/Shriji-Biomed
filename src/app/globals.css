@@ -1,0 +1,384 @@
+@import "tailwindcss";
+
+/* Light-only design. Values sampled from the reference design (refremce.png). */
+:root {
+  --background: #fafafa;
+  --foreground: #202020;
+  --surface: #f0f0f0;
+  --surface-soft: #f5f5f5;
+  --pill: #efefef;
+  --pill-hover: #e4e4e4;
+  --tag: #e6e6e6;
+  --muted: #666666;
+  --line: #dedede;
+  --logo: #050505;
+  /* Alternate section tint (cool slate from the hero's palette). */
+  --section-alt: #eef2f5;
+  /* Brand colours, sampled from logo.png. */
+  --brand-blue: #054cab;
+  --brand-red: #d8060d;
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-ink: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-soft: var(--surface-soft);
+  --color-pill: var(--pill);
+  --color-pill-hover: var(--pill-hover);
+  --color-tag: var(--tag);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-logo: var(--logo);
+  --color-brand-blue: var(--brand-blue);
+  --color-brand-red: var(--brand-red);
+  --font-sans: var(--font-inter);
+  --radius-card: 2rem;
+  --radius-panel: 2.5rem;
+  /* 1376px content + 2 x 32px gutters. */
+  --container-page: 90rem;
+}
+
+/* Safety net against sideways scroll on small screens. `clip` (not `hidden`) creates no
+   scroll container, so sticky/fixed elements and smooth scrolling keep working. */
+html,
+body {
+  overflow-x: clip;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Thin brand scrollbars on a clear track, for the page and every inner scroller.
+   Chrome/Edge/Safari use the ::-webkit-scrollbar rules: just the bar, no arrow buttons.
+   (Setting the standard scrollbar-width/color makes Chrome ignore these rules and draw
+   its own scrollbar with arrows, so those are only applied where webkit rules don't exist,
+   i.e. Firefox, whose thin scrollbar has no arrows.) */
+@supports not selector(::-webkit-scrollbar) {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(in srgb, var(--brand-blue) 55%, transparent) transparent;
+  }
+}
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+/* The track keeps clear of rounded corners (dropdowns, menus, cards). */
+::-webkit-scrollbar-track {
+  background: transparent;
+  margin-block: 10px;
+}
+::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: linear-gradient(var(--brand-blue), var(--brand-red));
+}
+
+/* Images can't be selected, dragged out or long-pressed to save (right-click and Firefox
+   dragging are blocked by components/image-guard.tsx). Deters casual saving only. */
+img,
+picture,
+svg[role="img"],
+[data-image] {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
+}
+
+/* Text selection in the brand red tint instead of the browser's blue. */
+::selection {
+  background: color-mix(in srgb, var(--brand-red) 18%, white);
+  color: var(--foreground);
+}
+
+/* Alternating section backgrounds, site-wide: every second <section> of a page is tinted so
+   visitors see where one section ends, and the tint fades in and out over 7rem so neighbouring
+   backgrounds blend instead of meeting in a hard edge. Cards inside a tinted section switch to
+   a near-white surface so they stay distinct from the tint. */
+main > section:nth-of-type(even) {
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    var(--section-alt) 7rem,
+    var(--section-alt) calc(100% - 7rem),
+    transparent
+  );
+  --surface-soft: color-mix(in srgb, #ffffff 72%, var(--section-alt));
+}
+
+/* In-page anchors land below the fixed header (64px once scrolled) with a little air. */
+[id] {
+  scroll-margin-top: 5rem;
+}
+
+/* While the services mega menu is open, the header and panel read as one surface:
+   the header turns the panel's solid colour (no translucency or blur) and drops the
+   scrolled hairline, so nothing separates them. */
+header:has([data-mega]:not([data-closed="true"]):is(:hover, :has(:focus-visible))) {
+  background-color: var(--background);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  box-shadow: none;
+}
+
+/* Brand blue -> red accent text (titles, tagline, eyebrows, tag pills). */
+.text-gradient-accent {
+  background: linear-gradient(90deg, var(--brand-blue), var(--brand-red));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+/* Links inside gradient text inherit the transparent colour, which would hide their underline. */
+.text-gradient-accent a {
+  text-decoration-color: var(--brand-blue);
+}
+
+/* Links that turn brand gradient on hover / keyboard focus (footer navigation). */
+.text-gradient-hover:is(:hover, :focus-visible) {
+  background: linear-gradient(90deg, var(--brand-blue), var(--brand-red));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-decoration-color: var(--brand-blue);
+}
+
+/* Highlighted text (hero caption): the brand gradient drifts slowly across the words. */
+.text-gradient-shimmer {
+  background: linear-gradient(90deg, var(--brand-blue), var(--brand-red), var(--brand-blue)) 0 0 / 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: text-shimmer 6s linear infinite;
+}
+@keyframes text-shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .text-gradient-shimmer {
+    animation: none;
+  }
+}
+
+/*
+ * Loading splash (components/splash), ported 1:1 from Topgun Mortgage
+ * Advisors. Shown only while the boot script has set <html data-splash="run">.
+ * Timeline from first paint:
+ *   0.15–2.5s  outlines draw (staggered per part, see splash/index.tsx)
+ *   2.3–3.1s   the artwork fades in behind them
+ *   2.75–3.45s the outlines fade away
+ *   2.95–3.85s one sheen passes
+ *   3.6s       the controller glides the logo into the header (0.9s)
+ * Only the outlines repaint; fill, sheen, backdrop and glide are composited.
+ * The fallback at 7s clears the screen only if scripts never load: once the
+ * controller runs (<html data-splash-controlled>), it owns the exit.
+ */
+.splash {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: none;
+  place-items: center;
+  animation: splash-fallback 400ms ease 7s forwards;
+}
+html[data-splash="run"] .splash {
+  display: grid;
+}
+html[data-splash="run"] [data-logo-target] {
+  opacity: 0;
+  animation: splash-fallback-in 300ms ease 7s forwards;
+}
+html[data-splash-controlled] .splash,
+html[data-splash-controlled] [data-logo-target] {
+  animation: none;
+}
+.splash__bg {
+  position: absolute;
+  inset: 0;
+  background: var(--background);
+  transition: opacity 900ms cubic-bezier(0.4, 0, 0.2, 1);
+  will-change: opacity;
+}
+.splash__stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(20px, 3vw, 36px);
+}
+/* Loading line: only while something holds the splash (`.is-waiting`). */
+.splash__wait {
+  position: relative;
+  width: min(40vw, 240px);
+  height: 2px;
+  overflow: hidden;
+  border-radius: 2px;
+  background: rgb(32 32 32 / 0.08);
+  opacity: 0;
+  transition: opacity 400ms ease;
+}
+.splash__wait::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 40%;
+  background: linear-gradient(90deg, transparent, var(--brand-red), transparent);
+  transform: translateX(-100%);
+  will-change: transform;
+  animation: splash-wait 1.2s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+.splash.is-waiting .splash__wait {
+  opacity: 1;
+}
+.splash.is-leaving .splash__wait {
+  opacity: 0;
+  transition-duration: 200ms;
+}
+@keyframes splash-wait {
+  to {
+    transform: translateX(250%);
+  }
+}
+.splash__logo {
+  position: relative;
+  width: min(78vw, 560px);
+  /* aspect-ratio is set inline from the traced logo (components/splash). */
+  transition: transform 900ms cubic-bezier(0.65, 0, 0.35, 1);
+  will-change: transform;
+}
+.splash__logo > * {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.splash__fill {
+  opacity: 0;
+  will-change: opacity;
+  animation: logo-fill-in 800ms cubic-bezier(0.4, 0, 0.2, 1) 2300ms forwards;
+}
+.splash__lines {
+  will-change: opacity;
+  animation: logo-fade-out 700ms cubic-bezier(0.4, 0, 0.2, 1) 2750ms forwards;
+}
+.splash__lines path {
+  fill: none;
+  stroke: url(#sb-logo-stroke);
+  stroke-width: 3.9; /* viewBox units (1911 wide): ~1.1px at full size */
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1 1;
+  stroke-dashoffset: 1;
+  animation: logo-draw var(--t) cubic-bezier(0.65, 0, 0.35, 1) var(--d) forwards;
+}
+@media (max-width: 640px) {
+  .splash__lines path {
+    stroke-width: 6.5;
+  }
+}
+/* The sheen brightens the artwork it crosses and leaves the background untouched. */
+.splash__sheen {
+  overflow: hidden;
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+.splash__sheen::before {
+  content: "";
+  position: absolute;
+  top: -20%;
+  bottom: -20%;
+  left: 0;
+  width: 26%;
+  background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.9), transparent);
+  transform: translateX(-130%) skewX(-18deg);
+  will-change: transform;
+  animation: logo-sheen 900ms cubic-bezier(0.45, 0, 0.25, 1) 2950ms forwards;
+}
+.splash.is-skipped .splash__lines,
+.splash.is-skipped .splash__sheen {
+  display: none;
+}
+.splash.is-skipped .splash__fill {
+  animation: none;
+  opacity: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .splash__lines,
+  .splash__sheen {
+    display: none;
+  }
+  .splash__fill {
+    animation: none;
+    opacity: 1;
+  }
+}
+.splash.is-leaving {
+  pointer-events: none;
+}
+.splash.is-leaving .splash__bg {
+  opacity: 0;
+}
+.splash.is-leaving.is-fading .splash__logo {
+  opacity: 0;
+  transition: opacity 500ms ease;
+}
+@keyframes logo-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes logo-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes logo-fill-in {
+  to {
+    opacity: 1;
+  }
+}
+@keyframes logo-sheen {
+  to {
+    transform: translateX(460%) skewX(-18deg);
+  }
+}
+@keyframes splash-fallback {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+@keyframes splash-fallback-in {
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
+  }
+}
